@@ -1,0 +1,5 @@
+H1 met {'min_ratio': 0.7079246926516183}
+H2 NOT met {'n_cells': 14}
+H3 NOT met {'n_R1': 12, 'n_R2_K5': 36}
+H4 met {'median_ratio_R1': 0.39608284912272557, 'median_ratio_R2': 0.01994306320261893}
+H5 met {'n_cells': 38}

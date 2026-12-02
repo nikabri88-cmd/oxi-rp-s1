@@ -1,0 +1,7 @@
+C1 B=0.0: Liouville 0.507527309929  eigen 0.507527309929  diff 1.89e-15  sum-1 -2.2e-16
+C1 B=0.05: Liouville 0.307971840340  eigen 0.307971840340  diff 9.44e-16  sum-1 0.0e+00
+C1 B=1.0: Liouville 0.356097326140  eigen 0.356097326140  diff 1.11e-16  sum-1 6.7e-16
+C2 sum-1 = 8.88e-16
+C3 spread over directions (isotropic) = 3.89e-16
+C4 toy: S = 48.6% (paper 48.2%), dPhiS = 0.249 (paper 0.246)
+C5 grid difference = 6.6e-09

@@ -1,0 +1,4 @@
+ROS-RP-S1 run record (written after the freeze)
+02.12.2026: freeze post https://t.me/attractordm/84. Hashes of protocol v0.2, ros_rp.py, run_confirm.py and analyze.py in the post match the freeze files. The SHA256SUMS_freeze.txt hash appears cut after 38 characters in the fetched page text (db5e7781aba1231461e5a31e008db26805a4ee3...); full value db5e7781aba1231461e5a31e008db26805a4ee307b2cf46df5788d9feb4fa54d, to be checked in the post itself. Run not started; waiting for «запускай».
+02.12.2026 14:24 UTC: «запускай» received; hashes in post confirmed by the author; freeze files re-verified; run started: python3 ros_rp_s1/code/run_confirm.py run_out 2
+02.12.2026 16:41 UTC: run finished, 63/63 jobs; frozen analyze.py run; results.json sha256 ab382aaffea6026c33c40964164b38b648f9f7b1607955d1e20ed151a3e4fafc

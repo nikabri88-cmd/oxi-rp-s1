@@ -1,0 +1,14 @@
+9af34c1e0af06b1062cab27933e33edf35ad02da24c5aae3f9c82062bc61227c  ./FREEZE.txt
+436f5e7d33fd4003e43b2eb8bba59f2f05953aa2b4647545611b8338d20bef88  ./checks.log
+59c5713320d30c320087833f1b24b83b6f8ad078831938e983e26d1cacb272f1  ./code/analyze.py
+8e612b6e9d5d1a7cdd289fcd4cfb664e7e8ce3bc4ec17aaadb74fb91d87d95b0  ./code/checks.py
+90f05fce328f5f2dc9b80018150919d32cf28cdf4a579d8e1d453c8ef91ca281  ./code/ros_rp.py
+424a6ffb02ec1d03f7ed5022b82bbc09b4f94c50f81aaffaa310674e28cb9a27  ./code/run_confirm.py
+2913b1866bc6dc28f5afff471c464bac061f470ab4aa2f2ea3fbc01f2d0a5151  ./pilot/independent_check/ROS-RP-S1_results.csv
+303bfbb9f61c31da6234f6ee305f43b6616a141184fb09475f3dcc80e41131d3  ./pilot/independent_check/ROS-RP-S1_review.pdf
+5dc684a4d619ba26fc526bb56a253e5bada95671ca3c3cfbf67b0cb59fdfed4e  ./pilot/pilot.py
+e88cc94a47ca952a120fee62b401218edd8b039adcd380baf30fa7dcb054008e  ./pilot/pilot_R1.json
+5ba0e2d1107396e57d6bbd75cf0ef7efc9708866673e03a554597e088d00e4fc  ./pilot/pilot_R2.json
+4621be673cb1242ba2c8bdbd524c90ddf922c2401e570b1cbafe0ff708a9e24d  ./pilot/pilot_R2.log
+a1a0bb72bdb731a993ab159b679c9a6a961cfc21c83257d0e277483b1260151a  ./protocol/ROS-RP-S1_protocol_v0.1_ru.md
+f0bcca131fd11dc3faf09a6949e78d6df8f42037c549a89d784809fb949d46a4  ./protocol/ROS-RP-S1_protocol_v0.2_ru.md

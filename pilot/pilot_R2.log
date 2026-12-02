@@ -1,0 +1,7 @@
+grid (6, 8) [0.99534738 0.00465262]
+grid (12, 16) [0.99534737 0.00465263]
+R2 1e+05 {'PhiT50': np.float64(0.032), 'dB_T': np.float64(-0.792), 'dB_S': np.float64(0.027), 'd17_T_x': np.float64(-63.452), 'd17_S_x': np.float64(2.108), 'd17_T_y': np.float64(-67.191), 'd17_S_y': np.float64(2.233), 'd17_T_z': np.float64(-63.24), 'd17_S_z': np.float64(2.101)} 348s
+R2 1e+06 {'PhiT50': np.float64(0.005), 'dB_T': np.float64(-0.012), 'dB_S': np.float64(0.0), 'd17_T_x': np.float64(-29.636), 'd17_S_x': np.float64(0.139), 'd17_T_y': np.float64(-37.515), 'd17_S_y': np.float64(0.175), 'd17_T_z': np.float64(-36.644), 'd17_S_z': np.float64(0.171)} 699s
+R2 1e+07 {'PhiT50': np.float64(0.001), 'dB_T': np.float64(-0.0), 'dB_S': np.float64(0.0), 'd17_T_x': np.float64(-3.866), 'd17_S_x': np.float64(0.005), 'd17_T_y': np.float64(-9.506), 'd17_S_y': np.float64(0.011), 'd17_T_z': np.float64(-9.412), 'd17_S_z': np.float64(0.011)} 1073s
+R2 1e+08 {'PhiT50': np.float64(0.001), 'dB_T': np.float64(-0.0), 'dB_S': np.float64(0.0), 'd17_T_x': np.float64(-0.197), 'd17_S_x': np.float64(0.0), 'd17_T_y': np.float64(-1.148), 'd17_S_y': np.float64(0.001), 'd17_T_z': np.float64(-1.137), 'd17_S_z': np.float64(0.001)} 1404s
+R2 1e+09 {'PhiT50': np.float64(0.001), 'dB_T': np.float64(-0.0), 'dB_S': np.float64(0.0), 'd17_T_x': np.float64(-0.006), 'd17_S_x': np.float64(0.0), 'd17_T_y': np.float64(-0.108), 'd17_S_y': np.float64(0.0), 'd17_T_z': np.float64(-0.107), 'd17_S_z': np.float64(0.0)} 1723s

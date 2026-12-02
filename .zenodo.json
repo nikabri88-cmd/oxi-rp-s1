@@ -1,0 +1,87 @@
+{
+  "title": "OXI-RP-S1: flavin-superoxide radical pair, pre-registered forecast of ¹⁷O and field effects",
+  "upload_type": "software",
+  "description": "OXI-RP-S1 (frozen files named ROS-RP-S1) is a pre-registered simulation study and the third check of the QR-L1 recipe for quantum processes in organisms. It asks how a flavin-superoxide radical pair (FADH•/O₂•⁻), if it operates in cells, should respond to a weak magnetic field (50 µT vs zero) and to replacing oxygen-16 with oxygen-17, whose nuclear spin couples to the electron, and up to what superoxide spin relaxation rate these responses stay visible; oxygen-18, without nuclear spin, is the control. Two regimes are modelled with an exact Liouville solution, Haberkorn kinetics, random-field relaxation and orientation averaging: a separated pair (R1, after the Simon group) and a tightly bound pair with strong dipolar coupling (R2, after Denton, Kattnig et al. 2024). The ¹⁷O hyperfine tensor of superoxide is taken from Chiesa et al. (2002). Protocol v0.1 was computed in full by an independent implementation before any freeze and is published as a pilot; protocol v0.2, code and pilots were frozen and their SHA-256 posted at https://t.me/attractordm/84 before the confirmatory run of 63 new cells on 2 December 2026. Results of the frozen analysis: H1 met (the ¹⁷O effect on the superoxide yield is at least half of the field effect everywhere, minimum ratio 0.708); H2 not met (with asymmetric kinetics the isotope effect exceeds the field effect in 13 of 14 rows, the exception short by 2.7%); H3 not met (the sign of the field effect is negative in the tight pair as in the separated pair; the positive sign seen in the pilot came from a 1.5 times stronger dipole); H4 met formally (medians 0.396 vs 0.020), but after the run it reduces to the superoxide/peroxide yield split, since the two yields sum to one; H5 met (38 rows). Main observation after the run: in both regimes the ¹⁷O effect stays above 1% at relaxation rates 4-400 times faster than those at which the field effect falls below 1%, because the ¹⁷O hyperfine coupling is about 150 times stronger than the Zeeman coupling at 50 µT. At the fastest relaxation (about 5 ns) the isotope changes the fate of about 1 pair in 100. The study is a model forecast for experiments with ¹⁷O vs ¹⁸O in cells, enzymes, planaria and flies; it does not show that the pair operates in cells. Protocols are in Russian. Code is released under MIT; text, protocols and results under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Ryzhkova, Julia",
+      "affiliation": "Siriona",
+      "orcid": "0009-0005-4194-6059"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "radical pair",
+    "superoxide",
+    "flavin",
+    "reactive oxygen species",
+    "oxygen-17",
+    "isotope effect",
+    "magnetic field effect",
+    "spin relaxation",
+    "dipolar coupling",
+    "Haberkorn kinetics",
+    "quantum biology",
+    "pre-registration",
+    "simulation",
+    "negative results"
+  ],
+  "version": "0.1.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41467-024-55124-x",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1063/1.1447907",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0093065",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/srep38543",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3389/fphys.2024.1348395",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2312.06597",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2110.12622",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2301.08554",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.24722612",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}

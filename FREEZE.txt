@@ -1,0 +1,10 @@
+ROS-RP-S1 freeze, protocol v0.2, 2 December 2026
+Author: Julia Ryzhkova (Siriona)
+
+protocol/ROS-RP-S1_protocol_v0.2_ru.md  f0bcca131fd11dc3faf09a6949e78d6df8f42037c549a89d784809fb949d46a4
+code/ros_rp.py                          90f05fce328f5f2dc9b80018150919d32cf28cdf4a579d8e1d453c8ef91ca281
+code/run_confirm.py                     424a6ffb02ec1d03f7ed5022b82bbc09b4f94c50f81aaffaa310674e28cb9a27
+code/analyze.py                         59c5713320d30c320087833f1b24b83b6f8ad078831938e983e26d1cacb272f1
+
+63 confirmatory jobs (21 R1, 42 R2), none computed before this freeze.
+Hypotheses H1-H5 as in section 6 of the protocol. Run only after these hashes are posted.

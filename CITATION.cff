@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "OXI-RP-S1: flavin-superoxide radical pair, pre-registered forecast of 17O and field effects"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/nikabri88-cmd/oxi-rp-s1"
+authors:
+  - family-names: Ryzhkova
+    given-names: Julia
+    affiliation: Siriona
+    orcid: "https://orcid.org/0009-0005-4194-6059"
+date-released: 2026-12-02
+license: MIT
+abstract: >-
+  OXI-RP-S1 (frozen files named ROS-RP-S1) is a pre-registered simulation study and the third check of the QR-L1 recipe
+  for quantum processes in organisms. It asks how a flavin-superoxide radical pair (FADH•/O2•-), if it operates in
+  cells, should respond to a weak magnetic field (50 uT vs zero) and to replacing oxygen-16 with oxygen-17, whose
+  nuclear spin couples to the electron, and up to what superoxide spin relaxation rate these responses stay visible;
+  oxygen-18, without nuclear spin, is the control. Two regimes are modelled with an exact Liouville solution, Haberkorn
+  kinetics, random-field relaxation and orientation averaging: a separated pair (R1, after the Simon group) and a
+  tightly bound pair with strong dipolar coupling (R2, after Denton, Kattnig et al. 2024). The 17O hyperfine tensor of
+  superoxide is taken from Chiesa et al. (2002). Protocol v0.1 was computed in full by an independent implementation
+  before any freeze and is published as a pilot; protocol v0.2, code and pilots were frozen and their SHA-256 posted at
+  https://t.me/attractordm/84 before the confirmatory run of 63 new cells on 2 December 2026. Results of the frozen
+  analysis: H1 met (the 17O effect on the superoxide yield is at least half of the field effect everywhere, minimum
+  ratio 0.708); H2 not met (with asymmetric kinetics the isotope effect exceeds the field effect in 13 of 14 rows, the
+  exception short by 2.7%); H3 not met (the sign of the field effect is negative in the tight pair as in the separated
+  pair; the positive sign seen in the pilot came from a 1.5 times stronger dipole); H4 met formally (medians 0.396 vs
+  0.020), but after the run it reduces to the superoxide/peroxide yield split, since the two yields sum to one; H5 met
+  (38 rows). Main observation after the run: in both regimes the 17O effect stays above 1% at relaxation rates 4-400
+  times faster than those at which the field effect falls below 1%, because the 17O hyperfine coupling is about 150
+  times stronger than the Zeeman coupling at 50 uT. At the fastest relaxation (about 5 ns) the isotope changes the fate
+  of about 1 pair in 100. The study is a model forecast for experiments with 17O vs ¹⁸O in cells, enzymes, planaria and
+  flies; it does not show that the pair operates in cells. Protocols are in Russian. Code is released under MIT; text,
+  protocols and results under CC BY 4.0.
+keywords:
+  - radical pair
+  - superoxide
+  - flavin
+  - reactive oxygen species
+  - oxygen-17
+  - isotope effect
+  - magnetic field effect
+  - spin relaxation
+  - dipolar coupling
+  - Haberkorn kinetics
+  - quantum biology
+  - pre-registration
+  - simulation
+  - negative results
