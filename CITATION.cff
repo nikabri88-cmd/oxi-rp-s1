@@ -3,6 +3,7 @@ message: "If you use this work, please cite it as below."
 title: "OXI-RP-S1: flavin-superoxide radical pair, pre-registered forecast of 17O and field effects"
 type: software
 version: "0.1.0"
+doi: "10.5281/zenodo.24757509"
 repository-code: "https://github.com/nikabri88-cmd/oxi-rp-s1"
 authors:
   - family-names: Ryzhkova

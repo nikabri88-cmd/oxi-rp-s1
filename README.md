@@ -1,5 +1,7 @@
 # OXI-RP-S1: flavin-superoxide radical pair, forecast before the experiment
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24757509.svg)](https://doi.org/10.5281/zenodo.24757509)
+
 OXI-RP-S1 is the public name of this study. The frozen files keep its working name ROS-RP-S1, because their SHA-256 hashes were posted under that name before the run; renaming them would break the check against the post.
 
 Julia Ryzhkova (Siriona, siriona.one; ORCID 0009-0005-4194-6059). Release v0.1.0, 2 December 2026.
@@ -50,4 +52,4 @@ Code (`code/*.py`, `pilot/pilot.py`): MIT. Text, protocols, results and logs: CC
 
 ## Cite
 
-Ryzhkova J. (2026). OXI-RP-S1: flavin-superoxide radical pair, pre-registered forecast of ¹⁷O and field effects. Version 0.1.0. https://github.com/nikabri88-cmd/oxi-rp-s1 (DOI on Zenodo after release).
+Ryzhkova J. (2026). OXI-RP-S1: flavin-superoxide radical pair, pre-registered forecast of ¹⁷O and field effects. Version 0.1.0. https://doi.org/10.5281/zenodo.24757509
